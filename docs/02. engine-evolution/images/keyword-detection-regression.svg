@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" width="960" height="402" role="img" aria-labelledby="title desc">
+<title id="title">Word-boundary regression results</title><desc id="desc">Developer-selected regression cases reported during the changes: risky modified inputs detected improved from one of 27 to 27 of 27; benign inputs allowed stayed 13 of 13.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#557286"/></marker></defs>
+<rect x="0" y="0" width="960" height="402" fill="#FFFFFF" rx="14"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="38" fill="#173247" font-size="25" font-weight="700" text-anchor="start">Word-boundary regression checks</text>
+<text x="30" y="66" fill="#52697B" font-size="18" font-weight="400" text-anchor="start">Same cases, before and after the spacing-rule change</text>
+<text x="30" y="109" fill="#173247" font-size="20" font-weight="700" text-anchor="start">Modified risky inputs detected</text>
+<text x="30" y="147" fill="#52697B" font-size="18" font-weight="700" text-anchor="start">Before</text>
+<rect x="200" y="125" width="640" height="30" rx="5" fill="#E6EAF0"/>
+<rect x="200" y="125" width="23.704" height="30" rx="5" fill="#789AAF"/>
+<text x="930" y="147" fill="#173247" font-size="20" font-weight="700" text-anchor="end">1/27</text>
+<text x="30" y="189" fill="#52697B" font-size="18" font-weight="700" text-anchor="start">After</text>
+<rect x="200" y="167" width="640" height="30" rx="5" fill="#E6EAF0"/>
+<rect x="200" y="167" width="640.000" height="30" rx="5" fill="#0D6575"/>
+<text x="930" y="189" fill="#173247" font-size="20" font-weight="700" text-anchor="end">27/27</text>
+<text x="30" y="246" fill="#173247" font-size="20" font-weight="700" text-anchor="start">Benign inputs allowed</text>
+<text x="30" y="284" fill="#52697B" font-size="18" font-weight="700" text-anchor="start">Before</text>
+<rect x="200" y="262" width="640" height="30" rx="5" fill="#E6EAF0"/>
+<rect x="200" y="262" width="640.000" height="30" rx="5" fill="#789AAF"/>
+<text x="930" y="284" fill="#173247" font-size="20" font-weight="700" text-anchor="end">13/13</text>
+<text x="30" y="326" fill="#52697B" font-size="18" font-weight="700" text-anchor="start">After</text>
+<rect x="200" y="304" width="640" height="30" rx="5" fill="#E6EAF0"/>
+<rect x="200" y="304" width="640.000" height="30" rx="5" fill="#0D6575"/>
+<text x="930" y="326" fill="#173247" font-size="20" font-weight="700" text-anchor="end">13/13</text>
+<rect x="30" y="365" width="900" height="25" rx="5" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="30" y="383" fill="#52697B" font-size="16" font-weight="400" text-anchor="start">Targeted developer-selected regression cases; not an independent accuracy benchmark.</text>
+</g></svg>

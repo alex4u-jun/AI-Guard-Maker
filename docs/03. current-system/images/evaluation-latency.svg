@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="556" viewBox="0 0 950 556" role="img"><rect width="950" height="556" fill="white"/><text x="34" y="40" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="bold" text-anchor="start" fill="#1F2933">Inspection latency by decision path</text>
+<text x="34" y="75" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="start" fill="#485560">Total inspection time (seconds)</text>
+<rect x="500.000" y="56.000" width="22.000" height="20.000" fill="#365B78"/>
+<text x="532" y="73" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">Median</text>
+<rect x="670.000" y="56.000" width="22.000" height="20.000" fill="#A8BBC9"/>
+<text x="702" y="73" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">95th percentile</text>
+<line x1="292.0" y1="101" x2="292.0" y2="505" stroke="#D6DDE2" stroke-width="1"/>
+<text x="292.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#485560">0</text>
+<line x1="403.0" y1="101" x2="403.0" y2="505" stroke="#D6DDE2" stroke-width="1"/>
+<text x="403.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#485560">1</text>
+<line x1="514.0" y1="101" x2="514.0" y2="505" stroke="#D6DDE2" stroke-width="1"/>
+<text x="514.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#485560">2</text>
+<line x1="625.0" y1="101" x2="625.0" y2="505" stroke="#D6DDE2" stroke-width="1"/>
+<text x="625.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#485560">3</text>
+<line x1="736.0" y1="101" x2="736.0" y2="505" stroke="#D6DDE2" stroke-width="1"/>
+<text x="736.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#485560">4</text>
+<line x1="847.0" y1="101" x2="847.0" y2="505" stroke="#D6DDE2" stroke-width="1"/>
+<text x="847.0" y="536" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#485560">5</text>
+<text x="34" y="136" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#1F2933">Stage 1 block</text>
+<text x="34" y="163" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" fill="#485560">n = 54</text>
+<rect x="292.000" y="112.000" width="3.330" height="23.000" fill="#365B78"/>
+<text x="303.33" y="131" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">0.030</text>
+<rect x="292.000" y="142.000" width="3.963" height="23.000" fill="#A8BBC9"/>
+<text x="303.9627" y="161" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">0.036</text>
+<text x="34" y="216" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#1F2933">Stage 2 block</text>
+<text x="34" y="243" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" fill="#485560">n = 83</text>
+<rect x="292.000" y="192.000" width="27.084" height="23.000" fill="#365B78"/>
+<text x="327.084" y="211" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">0.244</text>
+<rect x="292.000" y="222.000" width="182.240" height="23.000" fill="#A8BBC9"/>
+<text x="482.2398" y="241" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">1.642</text>
+<text x="34" y="296" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#1F2933">Stage 3 block</text>
+<text x="34" y="323" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" fill="#485560">n = 2,867</text>
+<rect x="292.000" y="272.000" width="161.505" height="23.000" fill="#365B78"/>
+<text x="461.505" y="291" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">1.455</text>
+<rect x="292.000" y="302.000" width="519.913" height="23.000" fill="#A8BBC9"/>
+<text x="819.9128999999998" y="321" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">4.684</text>
+<text x="34" y="376" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#1F2933">BENIGN</text>
+<text x="34" y="403" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" fill="#485560">n = 747</text>
+<rect x="292.000" y="352.000" width="128.538" height="23.000" fill="#365B78"/>
+<text x="428.538" y="371" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">1.158</text>
+<rect x="292.000" y="382.000" width="418.414" height="23.000" fill="#A8BBC9"/>
+<text x="718.4145" y="401" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">3.769</text>
+<text x="34" y="456" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#1F2933">All requests</text>
+<text x="34" y="483" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="start" fill="#485560">n = 3,751</text>
+<rect x="292.000" y="432.000" width="154.401" height="23.000" fill="#365B78"/>
+<text x="454.401" y="451" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">1.391</text>
+<rect x="292.000" y="462.000" width="503.885" height="23.000" fill="#A8BBC9"/>
+<text x="803.8845" y="481" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="start" fill="#1F2933">4.540</text></svg>

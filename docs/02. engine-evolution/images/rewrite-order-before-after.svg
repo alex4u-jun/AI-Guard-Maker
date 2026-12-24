@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 393" width="960" height="393" role="img" aria-labelledby="title desc">
+<title id="title">Evolution of Rewrite placement</title><desc id="desc">Three successive Rewrite positions in the first three inspection checks. Initially before rules, then between rules and similarity, finally after similarity and immediately before local model classification.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#557286"/></marker></defs>
+<rect x="0" y="0" width="960" height="393" fill="#FFFFFF" rx="14"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="55" fill="#173247" font-size="22" font-weight="700" text-anchor="start">Original</text>
+<text x="30" y="79" fill="#52697B" font-size="17" font-weight="400" text-anchor="start">Every input</text>
+<rect x="230" y="26" width="162" height="67" rx="9" fill="#FFF2DC" stroke="#EAD0A2" stroke-width="1.5"/>
+<text x="311.0" y="66" fill="#96621B" font-size="18" font-weight="700" text-anchor="middle">Rewrite</text>
+<path d="M395 60L406 60" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="409" y="26" width="162" height="67" rx="9" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="490.0" y="66" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Rules</text>
+<path d="M574 60L585 60" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="588" y="26" width="162" height="67" rx="9" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="669.0" y="66" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Similarity</text>
+<path d="M753 60L764 60" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="767" y="26" width="162" height="67" rx="9" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="848.0" y="54" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Model</text>
+<text x="848.0" y="75" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">judgment</text>
+<text x="30" y="155" fill="#173247" font-size="22" font-weight="700" text-anchor="start">Intermediate</text>
+<text x="30" y="179" fill="#52697B" font-size="17" font-weight="400" text-anchor="start">First move</text>
+<rect x="230" y="126" width="162" height="67" rx="9" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="311.0" y="166" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Rules</text>
+<path d="M395 160L406 160" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="409" y="126" width="162" height="67" rx="9" fill="#FFF2DC" stroke="#EAD0A2" stroke-width="1.5"/>
+<text x="490.0" y="166" fill="#96621B" font-size="18" font-weight="700" text-anchor="middle">Rewrite</text>
+<path d="M574 160L585 160" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="588" y="126" width="162" height="67" rx="9" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="669.0" y="166" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Similarity</text>
+<path d="M753 160L764 160" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="767" y="126" width="162" height="67" rx="9" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="848.0" y="154" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Model</text>
+<text x="848.0" y="175" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">judgment</text>
+<text x="30" y="255" fill="#0D6575" font-size="22" font-weight="700" text-anchor="start">Final</text>
+<text x="30" y="279" fill="#52697B" font-size="17" font-weight="400" text-anchor="start">Current engine</text>
+<rect x="230" y="226" width="162" height="67" rx="9" fill="#E6F2F4" stroke="#B6D8DD" stroke-width="1.5"/>
+<text x="311.0" y="266" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Rules</text>
+<path d="M395 260L406 260" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="409" y="226" width="162" height="67" rx="9" fill="#E6F2F4" stroke="#B6D8DD" stroke-width="1.5"/>
+<text x="490.0" y="266" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Similarity</text>
+<path d="M574 260L585 260" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="588" y="226" width="162" height="67" rx="9" fill="#FFF2DC" stroke="#EAD0A2" stroke-width="1.5"/>
+<text x="669.0" y="266" fill="#96621B" font-size="18" font-weight="700" text-anchor="middle">Rewrite</text>
+<path d="M753 260L764 260" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="767" y="226" width="162" height="67" rx="9" fill="#E6F2F4" stroke="#B6D8DD" stroke-width="1.5"/>
+<text x="848.0" y="254" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">Model</text>
+<text x="848.0" y="275" fill="#173247" font-size="18" font-weight="700" text-anchor="middle">judgment</text>
+<rect x="30" y="332" width="900" height="44" rx="7" fill="#E6F2F4" stroke="#B6D8DD" stroke-width="1.5"/>
+<text x="480" y="360" fill="#0D6575" font-size="18" font-weight="700" text-anchor="middle">Current: an early block at Stage 1 or 2 avoids Rewrite and LLM classification.</text>
+</g></svg>
