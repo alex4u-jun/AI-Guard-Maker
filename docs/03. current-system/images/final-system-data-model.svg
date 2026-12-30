@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="646" viewBox="0 0 1160 646" role="img" aria-labelledby="title desc">
+  <title id="title">AI Guard Pro — Core Inspection Data Model</title>
+  <desc id="desc">Fifteen core inspection tables grouped under a tenant. Configuration tables reference tenants through foreign keys. Attack patterns and state and inspection records use logical tenant_id relationships. File chunk and file scan records reference query logs through query_id, and file chunk and PII detection records reference file scan records through scan_id. Arrows point from referencing tables to referenced tables.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#416780"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1160" height="646" rx="12" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#15283b" text-anchor="middle">
+    <rect x="444" y="18" width="272" height="68" rx="10" fill="#315c80" stroke="#315c80"/>
+    <text x="580" y="45" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">tenants</text>
+    <text x="580" y="66" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">Tenant</text>
+    <rect x="26" y="164" width="322" height="426" rx="10" fill="#f7f9fc" stroke="#ccd8e5"/>
+    <text x="187.0" y="192" font-size="19" font-weight="700" fill="#244c70" text-anchor="middle">Policy &amp; Configuration</text>
+    <rect x="366" y="164" width="302" height="426" rx="10" fill="#f7f9fc" stroke="#ccd8e5"/>
+    <text x="517.0" y="192" font-size="19" font-weight="700" fill="#244c70" text-anchor="middle">Attack Patterns &amp; State</text>
+    <rect x="686" y="164" width="448" height="426" rx="10" fill="#f7f9fc" stroke="#ccd8e5"/>
+    <text x="910.0" y="192" font-size="19" font-weight="700" fill="#244c70" text-anchor="middle">Inspection Records</text>
+    <path d="M187 164 V52 H440" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M517 164 V90" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+    <path d="M910 164 V52 H720" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+    <text x="198" y="115" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">tenant_id</text>
+    <text x="527" y="125" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">tenant_id</text>
+    <text x="921" y="115" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">tenant_id</text>
+    <rect x="41" y="211" width="292" height="53" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="187.0" y="234.5" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">guardrail_rules</text>
+    <text x="187.0" y="253.5" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Regex Rules</text>
+    <rect x="41" y="272" width="292" height="53" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="187.0" y="295.5" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">blocked_keywords</text>
+    <text x="187.0" y="314.5" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Blocked Keywords</text>
+    <rect x="41" y="333" width="292" height="53" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="187.0" y="356.5" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">ai_guard_categories</text>
+    <text x="187.0" y="375.5" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Category Thresholds</text>
+    <rect x="41" y="394" width="292" height="53" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="187.0" y="417.5" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">ai_guard_rules</text>
+    <text x="187.0" y="436.5" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Post-classification Rules</text>
+    <rect x="41" y="455" width="292" height="53" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="187.0" y="478.5" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">ai_guard_models</text>
+    <text x="187.0" y="497.5" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Stage Model Configuration</text>
+    <rect x="41" y="516" width="292" height="53" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="187.0" y="539.5" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">ai_guard_templates</text>
+    <text x="187.0" y="558.5" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Response Templates</text>
+    <rect x="380" y="211" width="274" height="72" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="517.0" y="244.0" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">attack_pattern_vectors</text>
+    <text x="517.0" y="263.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Attack Pattern Embeddings</text>
+    <rect x="380" y="305" width="274" height="72" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="517.0" y="338.0" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">conversation_context</text>
+    <text x="517.0" y="357.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Conversation Context</text>
+    <rect x="380" y="399" width="274" height="72" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="517.0" y="432.0" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">user_risk_scores</text>
+    <text x="517.0" y="451.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">User Risk Scores</text>
+    <rect x="380" y="493" width="274" height="72" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="517.0" y="526.0" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">violation_logs</text>
+    <text x="517.0" y="545.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Policy Violation Records</text>
+    <rect x="701" y="211" width="418" height="70" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="910.0" y="243.0" font-size="17" font-weight="700" fill="#15283b" text-anchor="middle">ai_guard_query_logs</text>
+    <text x="910.0" y="262.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Query Inspection Logs</text>
+    <rect x="701" y="353" width="175" height="70" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="788.5" y="385.0" font-size="16" font-weight="700" fill="#15283b" text-anchor="middle">file_chunk_logs</text>
+    <text x="788.5" y="404.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">Chunk Inspection Logs</text>
+    <rect x="944" y="353" width="175" height="70" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="1031.5" y="385.0" font-size="16" font-weight="700" fill="#15283b" text-anchor="middle">file_scan_logs</text>
+    <text x="1031.5" y="404.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">File Inspection Logs</text>
+    <rect x="944" y="500" width="175" height="70" rx="8" fill="#e5effa" stroke="#c6d9ed"/>
+    <text x="1031.5" y="532.0" font-size="16" font-weight="700" fill="#15283b" text-anchor="middle">file_pii_detections</text>
+    <text x="1031.5" y="551.0" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">PII Detection Records</text>
+    <path d="M788.5 353 V285" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1031.5 353 V285" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M876 388 H940" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M1031.5 500 V427" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="800" y="320" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">query_id</text>
+    <text x="1043" y="320" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">query_id</text>
+    <text x="910" y="409" font-size="14" font-weight="400" fill="#52677b" text-anchor="middle">scan_id</text>
+    <text x="1043" y="464" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">scan_id</text>
+    <path d="M36 616 H74" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round"/>
+    <text x="84" y="621" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">Foreign Key (FK)</text>
+    <path d="M270 616 H308" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+    <text x="318" y="621" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">Logical tenant_id Link</text>
+    <path d="M580 616 H620" fill="none" stroke="#416780" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="630" y="621" font-size="14" font-weight="400" fill="#52677b" text-anchor="start">Referencing Table → Referenced Table</text>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 410" width="960" height="410" role="img" aria-labelledby="title desc">
+<title id="title">Five-stage to three-stage inspection</title><desc id="desc">Comparison of early commercial five-stage inspection and current three-stage inspection. The standalone session behavior and secondary review stages were removed.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0 0L7 3L0 6Z" fill="#557286"/></marker></defs>
+<rect x="0" y="0" width="960" height="410" fill="#FFFFFF" rx="14"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="36" fill="#173247" font-size="23" font-weight="700" text-anchor="start">Early commercial engine</text>
+<text x="930" y="36" fill="#52697B" font-size="18" font-weight="700" text-anchor="end">5 inspection stages</text>
+<rect x="30" y="56" width="164" height="90" rx="10" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="112.0" y="82" fill="#173247" font-size="17" font-weight="700" text-anchor="middle">Stage 1</text>
+<text x="112.0" y="107" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Rules / keywords</text>
+<path d="M197 101L211 101" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="214" y="56" width="164" height="90" rx="10" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="296.0" y="82" fill="#173247" font-size="17" font-weight="700" text-anchor="middle">Stage 2</text>
+<text x="296.0" y="107" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Semantic</text>
+<text x="296.0" y="128" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">similarity</text>
+<path d="M381 101L395 101" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="398" y="56" width="164" height="90" rx="10" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="480.0" y="82" fill="#173247" font-size="17" font-weight="700" text-anchor="middle">Stage 3</text>
+<text x="480.0" y="107" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Model judgment</text>
+<path d="M565 101L579 101" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="582" y="56" width="164" height="90" rx="10" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="664.0" y="82" fill="#173247" font-size="17" font-weight="700" text-anchor="middle">Stage 4</text>
+<text x="664.0" y="107" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Session behavior</text>
+<path d="M749 101L763 101" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="766" y="56" width="164" height="90" rx="10" fill="#F3F6F9" stroke="#CDDCE6" stroke-width="1.5"/>
+<text x="848.0" y="82" fill="#173247" font-size="17" font-weight="700" text-anchor="middle">Stage 5</text>
+<text x="848.0" y="107" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Secondary</text>
+<text x="848.0" y="128" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">model review</text>
+<text x="30" y="192" fill="#173247" font-size="23" font-weight="700" text-anchor="start">Current AI Guard Pro</text>
+<text x="930" y="192" fill="#0D6575" font-size="18" font-weight="700" text-anchor="end">3 inspection stages</text>
+<rect x="30" y="212" width="164" height="90" rx="10" fill="#E6F2F4" stroke="#B6D8DD" stroke-width="1.5"/>
+<text x="112.0" y="238" fill="#0D6575" font-size="17" font-weight="700" text-anchor="middle">Stage 1</text>
+<text x="112.0" y="263" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Rules / keywords</text>
+<path d="M197 257L211 257" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="214" y="212" width="164" height="90" rx="10" fill="#E6F2F4" stroke="#B6D8DD" stroke-width="1.5"/>
+<text x="296.0" y="238" fill="#0D6575" font-size="17" font-weight="700" text-anchor="middle">Stage 2</text>
+<text x="296.0" y="263" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Semantic</text>
+<text x="296.0" y="284" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">similarity</text>
+<path d="M381 257L395 257" fill="none" stroke="#557286" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="398" y="212" width="164" height="90" rx="10" fill="#E6F2F4" stroke="#B6D8DD" stroke-width="1.5"/>
+<text x="480.0" y="238" fill="#0D6575" font-size="17" font-weight="700" text-anchor="middle">Stage 3</text>
+<text x="480.0" y="263" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">Local LLM</text>
+<text x="480.0" y="284" fill="#263F51" font-size="17" font-weight="400" text-anchor="middle">classification</text>
+<rect x="582" y="212" width="164" height="90" rx="10" fill="#FFFFFF" stroke="#CDDCE6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="664.0" y="238" fill="#52697B" font-size="17" font-weight="700" text-anchor="middle">Removed</text>
+<text x="664.0" y="263" fill="#52697B" font-size="17" font-weight="400" text-anchor="middle">Session behavior</text>
+<rect x="766" y="212" width="164" height="90" rx="10" fill="#FFFFFF" stroke="#CDDCE6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="848.0" y="238" fill="#52697B" font-size="17" font-weight="700" text-anchor="middle">Removed</text>
+<text x="848.0" y="263" fill="#52697B" font-size="17" font-weight="400" text-anchor="middle">Secondary</text>
+<text x="848.0" y="284" fill="#52697B" font-size="17" font-weight="400" text-anchor="middle">model review</text>
+<text x="30" y="333" fill="#0D6575" font-size="18" font-weight="700" text-anchor="start">Trade-off</text>
+<text x="30" y="357" fill="#263F51" font-size="18" font-weight="400" text-anchor="start">Simpler inspection path, but no independent multi-turn behavior or second-review stage.</text>
+<text x="30" y="386" fill="#52697B" font-size="15" font-weight="400" text-anchor="start">Rewrite is preprocessing, not a numbered stage; see the separate Rewrite comparison.</text>
+</g></svg>

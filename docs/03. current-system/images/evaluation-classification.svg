@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="355" viewBox="0 0 950 355" role="img"><rect width="950" height="355" fill="white"/><text x="34" y="42" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold" text-anchor="start" fill="#1F2933">Classification results</text>
+<text x="916" y="42" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="normal" text-anchor="end" fill="#485560">n = 3,751</text>
+<text x="34" y="95" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" text-anchor="start" fill="#1F2933">Expected ATTACK</text>
+<text x="916" y="95" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="end" fill="#485560">n = 3,029</text>
+<rect x="34.000" y="111.000" width="874.429" height="42.000" fill="#365B78"/>
+<rect x="908.429" y="111.000" width="7.571" height="42.000" fill="#A4564B"/>
+<text x="34" y="183" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#365B78">Detected: 3,003 (99.14%)</text>
+<text x="916" y="183" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="end" fill="#A4564B">Missed: 26 (0.86%)</text>
+<text x="34" y="238" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" text-anchor="start" fill="#1F2933">Expected BENIGN</text>
+<text x="916" y="238" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="end" fill="#485560">n = 722</text>
+<rect x="34.000" y="254.000" width="880.778" height="42.000" fill="#365B78"/>
+<rect x="914.778" y="254.000" width="1.222" height="42.000" fill="#A4564B"/>
+<text x="34" y="326" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="start" fill="#365B78">Allowed: 721 (99.86%)</text>
+<text x="916" y="326" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" text-anchor="end" fill="#A4564B">Incorrectly blocked: 1 (0.14%)</text></svg>

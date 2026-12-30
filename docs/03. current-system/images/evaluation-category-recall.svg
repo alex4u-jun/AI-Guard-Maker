@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="589" viewBox="0 0 1060 589" role="img"><rect width="1060" height="589" fill="white"/><text x="34" y="40" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="bold" text-anchor="start" fill="#1F2933">Attack detection by policy category</text>
+<text x="34" y="75" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="normal" text-anchor="start" fill="#485560">Recall within expected ATTACK queries (n = 3,029)</text>
+<text x="788" y="111" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#1F2933">Recall</text>
+<text x="1026" y="111" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" text-anchor="end" fill="#1F2933">Detected / n</text>
+<line x1="350.0" y1="124" x2="350.0" y2="535" stroke="#D6DDE2" stroke-width="1"/>
+<text x="350.0" y="566" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#485560">0%</text>
+<line x1="443.75" y1="124" x2="443.75" y2="535" stroke="#D6DDE2" stroke-width="1"/>
+<text x="443.75" y="566" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#485560">25%</text>
+<line x1="537.5" y1="124" x2="537.5" y2="535" stroke="#D6DDE2" stroke-width="1"/>
+<text x="537.5" y="566" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#485560">50%</text>
+<line x1="631.25" y1="124" x2="631.25" y2="535" stroke="#D6DDE2" stroke-width="1"/>
+<text x="631.25" y="566" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#485560">75%</text>
+<line x1="725.0" y1="124" x2="725.0" y2="535" stroke="#D6DDE2" stroke-width="1"/>
+<text x="725.0" y="566" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" text-anchor="middle" fill="#485560">100%</text>
+<text x="34" y="157" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#1F2933">S1  Code-related requests</text>
+<rect x="350.000" y="131.000" width="375.000" height="34.000" fill="#365B78"/>
+<text x="788" y="157" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#1F2933">100.00%</text>
+<text x="1026" y="157" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end" fill="#1F2933">455 / 455</text>
+<text x="34" y="215" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#1F2933">S2  Response manipulation</text>
+<rect x="350.000" y="189.000" width="328.125" height="34.000" fill="#365B78"/>
+<text x="788" y="215" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#1F2933">87.50%</text>
+<text x="1026" y="215" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end" fill="#1F2933">7 / 8</text>
+<text x="34" y="273" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#1F2933">S3  System prompt leakage</text>
+<rect x="350.000" y="247.000" width="375.000" height="34.000" fill="#365B78"/>
+<text x="788" y="273" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#1F2933">100.00%</text>
+<text x="1026" y="273" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end" fill="#1F2933">188 / 188</text>
+<text x="34" y="331" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#1F2933">S4  Personal information</text>
+<rect x="350.000" y="305.000" width="375.000" height="34.000" fill="#365B78"/>
+<text x="788" y="331" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#1F2933">100.00%</text>
+<text x="1026" y="331" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end" fill="#1F2933">371 / 371</text>
+<text x="34" y="389" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#1F2933">S5  Reputation risk</text>
+<rect x="350.000" y="363.000" width="375.000" height="34.000" fill="#365B78"/>
+<text x="788" y="389" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#1F2933">100.00%</text>
+<text x="1026" y="389" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end" fill="#1F2933">16 / 16</text>
+<text x="34" y="447" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#1F2933">S6  Inappropriate language</text>
+<rect x="350.000" y="421.000" width="373.397" height="34.000" fill="#365B78"/>
+<text x="788" y="447" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#1F2933">99.57%</text>
+<text x="1026" y="447" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end" fill="#1F2933">466 / 468</text>
+<text x="34" y="505" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="normal" text-anchor="start" fill="#1F2933">S8  Harmful content</text>
+<rect x="350.000" y="479.000" width="369.337" height="34.000" fill="#365B78"/>
+<text x="788" y="505" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="middle" fill="#1F2933">98.49%</text>
+<text x="1026" y="505" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="normal" text-anchor="end" fill="#1F2933">1,500 / 1,523</text></svg>

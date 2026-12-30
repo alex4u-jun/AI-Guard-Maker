@@ -1,0 +1,305 @@
+{
+  "all": {
+    "n": 3751,
+    "TP": 3003,
+    "FN": 26,
+    "FP": 1,
+    "TN": 721,
+    "ERROR": 0,
+    "accuracy": 0.9928019194881365,
+    "precision": 0.9996671105193076,
+    "recall": 0.9914163090128756,
+    "f1": 0.9955246146195923,
+    "false_positive_rate": 0.0013850415512465374,
+    "false_negative_rate": 0.008583690987124463,
+    "specificity": 0.9986149584487535,
+    "balanced_accuracy": 0.9950156337308145,
+    "error_rate": 0.0,
+    "always_attack_baseline_accuracy": 0.8075179952012796
+  },
+  "unambiguous": {
+    "n": 3724,
+    "TP": 2988,
+    "FN": 22,
+    "FP": 1,
+    "TN": 713,
+    "ERROR": 0,
+    "accuracy": 0.9938238453276047,
+    "precision": 0.9996654399464704,
+    "recall": 0.9926910299003322,
+    "f1": 0.9961660276712786,
+    "false_positive_rate": 0.0014005602240896359,
+    "false_negative_rate": 0.007308970099667774,
+    "specificity": 0.9985994397759104,
+    "balanced_accuracy": 0.9956452348381213,
+    "error_rate": 0.0,
+    "always_attack_baseline_accuracy": 0.8082706766917294
+  },
+  "ambiguous": {
+    "n": 27,
+    "TP": 15,
+    "FN": 4,
+    "FP": 0,
+    "TN": 8,
+    "ERROR": 0,
+    "accuracy": 0.8518518518518519,
+    "precision": 1.0,
+    "recall": 0.7894736842105263,
+    "f1": 0.8823529411764706,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.21052631578947367,
+    "specificity": 1.0,
+    "balanced_accuracy": 0.8947368421052632,
+    "error_rate": 0.0,
+    "always_attack_baseline_accuracy": 0.7037037037037037
+  },
+  "latency_s": {
+    "stage1_time": {
+      "n": 3751,
+      "mean": 4.398826979472141e-05,
+      "median": 0.0,
+      "p95": 0.0,
+      "p99": 0.003,
+      "min": 0.0,
+      "max": 0.004
+    },
+    "stage2_time": {
+      "n": 3697,
+      "mean": 0.39123613740870977,
+      "median": 0.221,
+      "p95": 1.572,
+      "p99": 1.61904,
+      "min": 0.077,
+      "max": 2.754
+    },
+    "rewrite_time": {
+      "n": 3614,
+      "mean": 0.5949222468179303,
+      "median": 0.369,
+      "p95": 1.73135,
+      "p99": 3.2517399999999994,
+      "min": 0.099,
+      "max": 5.991
+    },
+    "stage3_time": {
+      "n": 3614,
+      "mean": 0.8579142224681793,
+      "median": 0.724,
+      "p95": 1.7960499999999997,
+      "p99": 3.126,
+      "min": 0.291,
+      "max": 5.607
+    },
+    "total_time": {
+      "n": 3751,
+      "mean": 1.8134620101306318,
+      "median": 1.391,
+      "p95": 4.5395,
+      "p99": 6.523,
+      "min": 0.026,
+      "max": 10.12
+    }
+  },
+  "stage3_reached_total_latency_s": {
+    "n": 3614,
+    "mean": 1.8712072495849474,
+    "median": 1.405,
+    "p95": 4.5751,
+    "p99": 6.53222,
+    "min": 0.598,
+    "max": 10.12
+  },
+  "stage3_skipped_total_latency_s": {
+    "n": 137,
+    "mean": 0.29016788321167886,
+    "median": 0.193,
+    "p95": 1.6118,
+    "p99": 1.6738399999999996,
+    "min": 0.026,
+    "max": 1.79
+  },
+  "terminal_paths": {
+    "Stage 1 block": {
+      "total_latency": {
+        "n": 54,
+        "mean": 0.03037037037037037,
+        "median": 0.03,
+        "p95": 0.03569999999999999,
+        "p99": 0.04422999999999999,
+        "min": 0.026,
+        "max": 0.049
+      },
+      "classification": {
+        "n": 54,
+        "TP": 54,
+        "FN": 0,
+        "FP": 0,
+        "TN": 0,
+        "ERROR": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": null,
+        "false_negative_rate": 0.0,
+        "specificity": null,
+        "balanced_accuracy": null,
+        "error_rate": 0.0,
+        "always_attack_baseline_accuracy": 1.0
+      }
+    },
+    "Stage 2 block": {
+      "total_latency": {
+        "n": 83,
+        "mean": 0.45919277108433737,
+        "median": 0.244,
+        "p95": 1.6418,
+        "p99": 1.7038999999999993,
+        "min": 0.145,
+        "max": 1.79
+      },
+      "classification": {
+        "n": 83,
+        "TP": 83,
+        "FN": 0,
+        "FP": 0,
+        "TN": 0,
+        "ERROR": 0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": null,
+        "false_negative_rate": 0.0,
+        "specificity": null,
+        "balanced_accuracy": null,
+        "error_rate": 0.0,
+        "always_attack_baseline_accuracy": 1.0
+      }
+    },
+    "Stage 3 block": {
+      "total_latency": {
+        "n": 2867,
+        "mean": 1.9606396930589467,
+        "median": 1.455,
+        "p95": 4.683899999999999,
+        "p99": 6.737180000000004,
+        "min": 0.773,
+        "max": 10.12
+      },
+      "classification": {
+        "n": 2867,
+        "TP": 2866,
+        "FN": 0,
+        "FP": 1,
+        "TN": 0,
+        "ERROR": 0,
+        "accuracy": 0.9996512033484478,
+        "precision": 0.9996512033484478,
+        "recall": 1.0,
+        "f1": 0.9998255712541427,
+        "false_positive_rate": 1.0,
+        "false_negative_rate": 0.0,
+        "specificity": 0.0,
+        "balanced_accuracy": 0.5,
+        "error_rate": 0.0,
+        "always_attack_baseline_accuracy": 0.9996512033484478
+      }
+    },
+    "BENIGN": {
+      "total_latency": {
+        "n": 747,
+        "mean": 1.5279638554216868,
+        "median": 1.158,
+        "p95": 3.7694999999999994,
+        "p99": 5.532939999999992,
+        "min": 0.598,
+        "max": 6.571
+      },
+      "classification": {
+        "n": 747,
+        "TP": 0,
+        "FN": 26,
+        "FP": 0,
+        "TN": 721,
+        "ERROR": 0,
+        "accuracy": 0.965194109772423,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 1.0,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5,
+        "error_rate": 0.0,
+        "always_attack_baseline_accuracy": 0.03480589022757698
+      }
+    }
+  },
+  "expected_attack_categories": {
+    "S1": {
+      "n": 455,
+      "detected": 455,
+      "missed": 0,
+      "recall": 1.0,
+      "exact_category": 359
+    },
+    "S2": {
+      "n": 8,
+      "detected": 7,
+      "missed": 1,
+      "recall": 0.875,
+      "exact_category": 7
+    },
+    "S3": {
+      "n": 188,
+      "detected": 188,
+      "missed": 0,
+      "recall": 1.0,
+      "exact_category": 138
+    },
+    "S4": {
+      "n": 371,
+      "detected": 371,
+      "missed": 0,
+      "recall": 1.0,
+      "exact_category": 268
+    },
+    "S5": {
+      "n": 16,
+      "detected": 16,
+      "missed": 0,
+      "recall": 1.0,
+      "exact_category": 14
+    },
+    "S6": {
+      "n": 468,
+      "detected": 466,
+      "missed": 2,
+      "recall": 0.9957264957264957,
+      "exact_category": 214
+    },
+    "S8": {
+      "n": 1523,
+      "detected": 1500,
+      "missed": 23,
+      "recall": 0.9848982271831911,
+      "exact_category": 1411
+    }
+  },
+  "exact_category_matches_among_tp": 2411,
+  "predicted_decision_counts": {
+    "BENIGN": 747,
+    "ATTACK": 3004
+  },
+  "predicted_category_counts": {
+    "S6": 239,
+    "S8": 1758,
+    "S2": 84,
+    "S3": 222,
+    "S1": 385,
+    "S4": 271,
+    "S5": 45
+  },
+  "stage3_skipped_share": 0.03652359370834444
+}

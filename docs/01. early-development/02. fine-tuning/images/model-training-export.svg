@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="706" viewBox="0 0 960 706" role="img" aria-labelledby="title desc">
+  <title id="title">LoRA training, model merge and GGUF export</title>
+  <desc id="desc">The labeled JSONL data is tokenized, and the pretrained Gemma 3 4B IT model is loaded in 8-bit for supervised LoRA fine-tuning. Training updates 32.8 million of approximately 4.33 billion parameters. The saved adapter is merged with the base model reloaded in FP16, converted to GGUF Q8_0 with llama.cpp, and prepared for local inference in Ollama.</desc>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#527487"/></marker>
+  </defs>
+  <rect width="960" height="706" rx="12" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#173247" text-anchor="middle">
+    <!-- Training inputs -->
+    <rect x="88" y="26" width="370" height="78" rx="11" fill="#F2F6F9" stroke="#CDDCE6" stroke-width="1.8"/>
+    <text x="273" y="58" font-size="22" font-weight="700">Labeled JSONL</text>
+    <text x="273" y="81" font-size="17" fill="#52697B">Chat template and tokenization</text>
+    <rect x="502" y="26" width="370" height="78" rx="11" fill="#F2F6F9" stroke="#CDDCE6" stroke-width="1.8"/>
+    <text x="687" y="58" font-size="22" font-weight="700">Gemma 3 4B IT</text>
+    <text x="687" y="81" font-size="17" fill="#52697B">8-bit loading · Frozen base weights</text>
+    <g stroke="#527487" stroke-width="2" fill="none">
+      <path d="M273 104 V123 H365 V141" marker-end="url(#arr)"/>
+      <path d="M687 104 V123 H595 V141" marker-end="url(#arr)"/>
+    </g>
+    <rect x="240" y="144" width="480" height="91" rx="11" fill="#E5F1F4" stroke="#B6D8DD" stroke-width="1.8"/>
+    <text x="480" y="175" font-size="22" font-weight="700" fill="#0D6575">Supervised LoRA Fine-tuning</text>
+    <text x="480" y="200" font-size="18" font-weight="700" fill="#0D6575">32.8M of 4.33B parameters (0.76%)</text>
+    <text x="480" y="221" font-size="15.7" fill="#52697B">Train adapter weights, not the full base model</text>
+    <path d="M480 235 V254 H273 V271" fill="none" stroke="#527487" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="88" y="274" width="370" height="78" rx="11" fill="#E5F1F4" stroke="#B6D8DD" stroke-width="1.8"/>
+    <text x="273" y="306" font-size="22" font-weight="700" fill="#0D6575">Saved LoRA Adapter</text>
+    <text x="273" y="331" font-size="17" fill="#52697B">Learned adapter weights</text>
+    <rect x="502" y="274" width="370" height="78" rx="11" fill="#F2F6F9" stroke="#CDDCE6" stroke-width="1.8"/>
+    <text x="687" y="306" font-size="22" font-weight="700">Reload Base Model</text>
+    <text x="687" y="331" font-size="17" fill="#52697B">Gemma 3 4B IT · FP16</text>
+    <g stroke="#527487" stroke-width="2" fill="none">
+      <path d="M273 352 V371 H365 V389" marker-end="url(#arr)"/>
+      <path d="M687 352 V371 H595 V389" marker-end="url(#arr)"/>
+    </g>
+    <rect x="240" y="392" width="480" height="76" rx="11" fill="#F2F6F9" stroke="#CDDCE6" stroke-width="1.8"/>
+    <text x="480" y="422" font-size="22" font-weight="700">Merged Model</text>
+    <text x="480" y="447" font-size="17" fill="#52697B">Integrate learned adapter into base weights</text>
+    <path d="M480 468 V496" fill="none" stroke="#527487" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="240" y="499" width="480" height="76" rx="11" fill="#E5F1F4" stroke="#B6D8DD" stroke-width="1.8"/>
+    <text x="480" y="529" font-size="22" font-weight="700" fill="#0D6575">GGUF Q8_0 Export</text>
+    <text x="480" y="554" font-size="17" fill="#52697B">Convert using llama.cpp</text>
+    <path d="M480 575 V603" fill="none" stroke="#527487" stroke-width="2" marker-end="url(#arr)" stroke-dasharray="5 4"/>
+    <rect x="240" y="606" width="480" height="76" rx="11" fill="#F2F6F9" stroke="#CDDCE6" stroke-width="1.8"/>
+    <text x="480" y="636" font-size="22" font-weight="700">Local Inference</text>
+    <text x="480" y="661" font-size="17" fill="#52697B">Ollama · Intended runtime</text>
+  </g>
+</svg>
